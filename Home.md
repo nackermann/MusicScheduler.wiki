@@ -9,3 +9,4 @@
 - [Mockup](https://github.com/Greek6/MusicScheduler/blob/develop/MusicScheduler/Resources/Mockup.psd)
 
 ### Ideas
+- [Ideas](https://github.com/Greek6/MusicScheduler/wiki/Ideas)
