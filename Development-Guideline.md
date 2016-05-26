@@ -1,3 +1,6 @@
+### GitHub
+* Use [Waffle](https://waffle.io/Greek6/MusicScheduler/join) for Issue Management or assign labels manually
+
 ### Git
 * Use ```git rebase``` instead of ```git merge``` when pulling to develop
 * Create a ```pull request``` before merging into develop. Pull requests should always be ```squashed``` when merging.
